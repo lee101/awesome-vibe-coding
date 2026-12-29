@@ -387,6 +387,7 @@ How to write better prompts that produce better AI-generated code.
 Pre-built prompts optimized for common coding tasks.
 
 - [Awesome ChatGPT Prompts](https://github.com/f/awesome-chatgpt-prompts) - Massive collection of curated prompts including many for coding. 100K+ stars.
+- [DSH Explore](https://dshapp.ai/templates) - Test a working interaction before adapting a coding prompt for a one-button game, 3D scene or data dashboard.
 - [Fabric](https://github.com/danielmiessler/fabric) - Open-source framework for augmenting humans using AI. Includes coding-specific "patterns" for code review, security analysis, and more.
 - [Prompt Hub](https://www.prompthub.us) - Library of tested, production-ready prompts for various coding tasks.
 - [FlowGPT](https://flowgpt.com) - Community platform for sharing and discovering effective AI prompts.
